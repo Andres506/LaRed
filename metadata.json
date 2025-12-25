@@ -1,0 +1,7 @@
+{
+  "name": "La Red Padel",
+  "description": "The ultimate platform for Padel enthusiasts. Compete, connect, and find courts using AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
